@@ -3,12 +3,12 @@
 <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/99fe55d3-ad1d-4ab0-a164-ddef7f3a1eaa" />
 
   </a>
-  <h1>Clash 精选：最小可用客户端集 (2026年11月更新)</h1>
+  <h1>Clash 精选：最小可用客户端集 (2026年12月更新)</h1>
   <p>
     <b>少而精的短评卡片，只保留维护中主力</b>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Update-2026.11-brightgreen.svg" alt="Update">
+    <img src="https://img.shields.io/badge/Update-2026.12-brightgreen.svg" alt="Update">
     <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
     <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
   </p>
